@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-labelledby="t d">
+<title id="t">Repo activity: x402-business-agents</title>
+<desc id="d">agamemnon-coder/x402-business-agents: 3,865 commits on main all time, 3,865 in 2026, 464 pull requests merged, 12 releases (latest v1.5.4). Commits by weekday, Monday to Sunday (UTC): 429, 110, 107, 1,577, 881, 495, 266. From the GitHub REST API.</desc>
+<style>
+svg{--fg:#1f2328;--muted:#59636e;--faint:#818b98;--line:#d1d9e0;--subtle:#f6f8fa;--accent:#0969da;--ok:#1a7f37;--bad:#cf222e;--warn:#9a6700;--purser:#246bdd;--track:#e6eaef;--frame:#d1d9e0;--shadow:rgba(31,35,40,.18);--g0:#ebedf0;--g0l:#c1c2c5;--g0r:#9b9c9e;--g1:#9be9a8;--g1l:#7fbf8a;--g1r:#669a6f;--g2:#40c463;--g2l:#34a151;--g2r:#2a8141;--g3:#30a14e;--g3l:#278440;--g3r:#206a33;--g4:#216e39;--g4l:#1b5a2f;--g4r:#164926}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.faint{fill:var(--faint)}.accent{fill:var(--accent)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}.warn{fill:var(--warn)}.purser{fill:var(--purser)}
+.s-muted{stroke:var(--muted)}.s-line{stroke:var(--line)}.s-ok{stroke:var(--ok)}.s-bad{stroke:var(--bad)}.s-warn{stroke:var(--warn)}.s-accent{stroke:var(--accent)}.s-track{stroke:var(--track)}
+.title{font-size:15px;font-weight:600}.label{font-size:12px}.small{font-size:11px}.big{font-size:22px;font-weight:600}.num{font-size:20px;font-weight:600}
+.rise{transform-box:fill-box;transform-origin:50% 100%;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.dot{animation:dot 2.4s ease-in-out infinite}
+@keyframes dot{0%,100%{opacity:1}50%{opacity:.35}}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<g transform="translate(4 6)" class="s-muted"><circle cx="8" cy="8" r="2.8" fill="none" stroke-width="1.5"/><path d="M1 8h4.2M10.8 8H15" stroke-width="1.5" stroke-linecap="round"/></g><text class="title" x="28" y="19">Repo activity · x402-business-agents</text>
+<g class="fade" style="animation-delay:0.1s"><text class="num" x="4" y="52">3,865</text><text class="small muted" x="4" y="69">commits on main, all time</text></g>
+<g class="fade" style="animation-delay:0.22s"><text class="num" x="204" y="52">3,865</text><text class="small muted" x="204" y="69">commits in 2026</text></g>
+<g class="fade" style="animation-delay:0.33999999999999997s"><text class="num" x="4" y="102">464</text><text class="small muted" x="4" y="119">pull requests merged</text></g>
+<g class="fade" style="animation-delay:0.45999999999999996s"><text class="num" x="204" y="102">12</text><text class="small muted" x="204" y="119">releases · latest v1.5.4</text></g>
+<text class="small muted" x="4" y="146">weekly rhythm: commits by weekday (UTC)</text>
+<rect class="rise" style="fill:var(--g2);animation-delay:0.40s" x="8" y="210" width="40" height="14" rx="3"/>
+<text class="small muted" x="28" y="238" text-anchor="middle">Mon</text><text class="small faint" x="28" y="206" text-anchor="middle">429</text>
+<rect class="rise" style="fill:var(--g1);animation-delay:0.47s" x="63" y="221" width="40" height="3" rx="3"/>
+<text class="small muted" x="83" y="238" text-anchor="middle">Tue</text><text class="small faint" x="83" y="217" text-anchor="middle">110</text>
+<rect class="rise" style="fill:var(--g1);animation-delay:0.54s" x="118" y="221" width="40" height="3" rx="3"/>
+<text class="small muted" x="138" y="238" text-anchor="middle">Wed</text><text class="small faint" x="138" y="217" text-anchor="middle">107</text>
+<rect class="rise" style="fill:var(--g4);animation-delay:0.61s" x="173" y="174" width="40" height="50" rx="3"/>
+<text class="small muted" x="193" y="238" text-anchor="middle">Thu</text><text class="small faint" x="193" y="170" text-anchor="middle">1,577</text>
+<rect class="rise" style="fill:var(--g3);animation-delay:0.68s" x="228" y="196" width="40" height="28" rx="3"/>
+<text class="small muted" x="248" y="238" text-anchor="middle">Fri</text><text class="small faint" x="248" y="192" text-anchor="middle">881</text>
+<rect class="rise" style="fill:var(--g2);animation-delay:0.75s" x="283" y="208" width="40" height="16" rx="3"/>
+<text class="small muted" x="303" y="238" text-anchor="middle">Sat</text><text class="small faint" x="303" y="204" text-anchor="middle">495</text>
+<rect class="rise" style="fill:var(--g1);animation-delay:0.82s" x="338" y="216" width="40" height="8" rx="3"/>
+<text class="small muted" x="358" y="238" text-anchor="middle">Sun</text><text class="small faint" x="358" y="212" text-anchor="middle">266</text>
+</svg>

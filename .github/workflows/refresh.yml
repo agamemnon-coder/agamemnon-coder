@@ -1,0 +1,69 @@
+# Refresh the command centre: once a day (and by hand), scripts/build.mjs reads every public source again and redraws
+# assets/*.svg, data/snapshot.json and README.md. A source that cannot be read is never guessed: its panels keep their
+# last good SVG, the changes that were read are still committed, and the job then fails so the miss is visible.
+# Harden-Runner blocks every outbound host but the ones listed (the GitHub Actions results storage and cache hosts are
+# allowed by its agent itself). Actions are pinned by full commit SHA, the same pins as agamemnon-coder/x402-business-agents.
+name: refresh
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # commit the redrawn SVGs to this repository
+    steps:
+      - name: Harden the runner (block all but the listed hosts)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: block
+          # GitHub (checkout, push, the REST API, the x402 records on raw.githubusercontent.com, a Node download if
+          # setup-node needs one), nodejs.org (setup-node's fallback), the two Purser hosts, Mozilla Observatory,
+          # the OpenSSF Scorecard API, and PageSpeed Insights (used only when the PAGESPEED_API_KEY secret is set).
+          allowed-endpoints: >
+            github.com:443
+            api.github.com:443
+            codeload.github.com:443
+            raw.githubusercontent.com:443
+            objects.githubusercontent.com:443
+            release-assets.githubusercontent.com:443
+            nodejs.org:443
+            kit11.max-31b.workers.dev:443
+            purser-try.max-31b.workers.dev:443
+            observatory-api.mdn.mozilla.net:443
+            api.scorecard.dev:443
+            www.googleapis.com:443
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true # the commit step pushes with this job's token
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - name: Read the sources and redraw
+        id: build
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # read-only use: public GitHub data, for the higher rate limit
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }} # optional; without it the Lighthouse panel keeps its measured date
+        run: node scripts/build.mjs
+      - name: Commit only if something changed
+        run: |
+          git add assets README.md data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Refresh the command centre (scripts/build.mjs)"
+          git push
+      - name: Fail if a source could not be read
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "::error::A source could not be read; its panels kept their last good SVG. See the build step's log."
+          exit 1

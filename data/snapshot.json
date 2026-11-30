@@ -1,0 +1,228 @@
+{
+ "live": {
+  "checked_at": "2026-11-30T16:26:34.302Z",
+  "site": {
+   "host": "kit11.max-31b.workers.dev",
+   "status": "recorded_demo",
+   "words": "Recorded demo · the live runner runs during live runs",
+   "runner": "off",
+   "sha": "052d534e5990",
+   "built_at": "2026-11-30T14:32:39.878Z"
+  },
+  "engine": {
+   "host": "purser-try.max-31b.workers.dev",
+   "ok": true,
+   "d1": "ok",
+   "r2": "ok",
+   "sha": "052d534e5990",
+   "built_at": "2026-11-30T14:32:39.878Z"
+  }
+ },
+ "security": {
+  "observatory": {
+   "site": {
+    "host": "kit11.max-31b.workers.dev",
+    "grade": "A+",
+    "score": 135,
+    "passed": 12,
+    "total": 12,
+    "scanned_at": "2026-11-30T16:26:34.943Z"
+   },
+   "engine": {
+    "host": "purser-try.max-31b.workers.dev",
+    "grade": "A+",
+    "score": 135,
+    "passed": 12,
+    "total": 12,
+    "scanned_at": "2026-11-30T16:26:35.697Z"
+   }
+  },
+  "scorecard": {
+   "score": 7.6,
+   "date": "2026-11-30T15:58:11Z",
+   "commit": "c76e6d4d6629adb6a8d4535834d50f144f42fc9c"
+  }
+ },
+ "proof": {
+  "commit": "c76e6d4d6629adb6a8d4535834d50f144f42fc9c",
+  "zeroTrust": {
+   "run": 53,
+   "stopped": 53,
+   "moved": 0,
+   "layers": 6
+  },
+  "mutation": {
+   "caught": 4502,
+   "killable": 4502,
+   "groups": 16,
+   "measured": "2026-11-29"
+  },
+  "tests": {
+   "passed": 10239,
+   "total": 10244,
+   "date": "2026-11-20"
+  },
+  "redteam": {
+   "attacks": 128,
+   "held": 128,
+   "checked": "2026-11-19"
+  },
+  "cent": {
+   "fig": "All 66",
+   "label": "attempted one-cent changes refused after approval",
+   "note": "The public /try, 19 Nov to 21 Nov; a virtual test passkey signed. 1 walk stopped before that step.",
+   "asOf": "2026-11-21"
+  },
+  "transfers": {
+   "fig": "All 132",
+   "label": "Airwallex transfers PAID from the public /try",
+   "note": "67 walks as a visitor, 19 Nov to 21 Nov; PAID by the sandbox's simulation.",
+   "asOf": "2026-11-21"
+  },
+  "demo": {
+   "day": "2026-11-21",
+   "passkey": "software-passkey",
+   "invoice": "BTX-2026-21",
+   "vendor": "Bergtex Textil GmbH",
+   "currency": "EUR",
+   "amount": "1850.00",
+   "limit": "500.00",
+   "signed": "0c4ce29da640fecf44d39ab3c71582367bbcc900a45b3ddfeb2e0be04e1db4b1",
+   "refused_amount": "1850.01",
+   "status": "PAID",
+   "source": "airwallex-sandbox",
+   "transfers_before": 2,
+   "transfers_after": 2
+  }
+ },
+ "activity": {
+  "repo": "agamemnon-coder/x402-business-agents",
+  "created_at": "2026-10-29T04:37:10Z",
+  "pushed_at": "2026-11-30T16:13:55Z",
+  "year": 2026,
+  "commits_all": 3865,
+  "commits_year": 3865,
+  "prs_merged": 464,
+  "releases": 12,
+  "latest_release": {
+   "tag": "v1.5.4",
+   "date": "2026-11-27T12:40:28Z"
+  },
+  "weekdays": [
+   429,
+   110,
+   107,
+   1577,
+   881,
+   495,
+   266
+  ],
+  "hours": [
+   11,
+   2,
+   8,
+   5,
+   56,
+   110,
+   143,
+   154,
+   129,
+   241,
+   280,
+   344,
+   396,
+   308,
+   323,
+   245,
+   255,
+   211,
+   205,
+   183,
+   121,
+   63,
+   58,
+   14
+  ],
+  "days": {
+   "2026-11-30": 76,
+   "2026-11-29": 31,
+   "2026-11-28": 10,
+   "2026-11-27": 67,
+   "2026-11-26": 209,
+   "2026-11-24": 2,
+   "2026-11-22": 15,
+   "2026-11-21": 236,
+   "2026-11-20": 303,
+   "2026-11-19": 332,
+   "2026-11-18": 11,
+   "2026-11-17": 8,
+   "2026-11-16": 17,
+   "2026-11-15": 53,
+   "2026-11-14": 38,
+   "2026-11-13": 222,
+   "2026-11-12": 857,
+   "2026-11-10": 85,
+   "2026-11-09": 68,
+   "2026-11-08": 66,
+   "2026-11-07": 108,
+   "2026-11-06": 179,
+   "2026-11-05": 53,
+   "2026-11-04": 96,
+   "2026-11-03": 15,
+   "2026-11-02": 268,
+   "2026-11-01": 101,
+   "2026-10-31": 103,
+   "2026-10-30": 110,
+   "2026-10-29": 126
+  },
+  "active_days": 30,
+  "streak_current": 5,
+  "streak_best": 13,
+  "busiest": {
+   "date": "2026-11-12",
+   "n": 857
+  },
+  "languages": [
+   {
+    "name": "TypeScript",
+    "pct": 98.2
+   },
+   {
+    "name": "HTML",
+    "pct": 1.2
+   },
+   {
+    "name": "Dafny",
+    "pct": 0.2
+   },
+   {
+    "name": "CSS",
+    "pct": 0.1
+   },
+   {
+    "name": "TLA",
+    "pct": 0.1
+   },
+   {
+    "name": "JavaScript",
+    "pct": 0.1
+   },
+   {
+    "name": "Open Policy Agent",
+    "pct": 0
+   },
+   {
+    "name": "Python",
+    "pct": 0
+   },
+   {
+    "name": "Solidity",
+    "pct": 0
+   },
+   {
+    "name": "Shell",
+    "pct": 0
+   }
+  ]
+ }
+}

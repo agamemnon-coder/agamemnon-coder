@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="690" viewBox="0 0 400 690" role="img" aria-labelledby="t d">
+<title id="t">purser — command centre: live status and one payment</title>
+<desc id="d">site: kit11.max-31b.workers.dev, up build 052d534e5990; engine: purser-try.max-31b.workers.dev, ok build 052d534e5990; headers: Mozilla Observatory, A+ · A+  12/12 tests each; supply: OpenSSF Scorecard, 7.6 / 10; attacks: payment path stopped, 53 of 53  0 moved money; mutants: planted bugs caught, 4,502 of 4,502; tests: passing, last full run, 10,239  20 Nov; money: test only, sandbox  nothing real moves. Replay of the recorded /try walk of 21 Nov 2026 (test money): invoice BTX-2026-21 from Bergtex Textil GmbH, EUR 1,850.00, above the agent's EUR 500.00 limit; the CFO signs the SHA-256 of the exact terms (0c4ce29d…b4b1) with a virtual test passkey; paid, Airwallex sandbox PAID (settlement simulated). The same signature with EUR 1,850.01: refused, nothing paid.</desc>
+<style>
+svg{--fg:#1f2328;--muted:#59636e;--faint:#818b98;--line:#d1d9e0;--subtle:#f6f8fa;--accent:#0969da;--ok:#1a7f37;--bad:#cf222e;--warn:#9a6700;--purser:#246bdd;--track:#e6eaef;--frame:#d1d9e0;--shadow:rgba(31,35,40,.18);--g0:#ebedf0;--g0l:#c1c2c5;--g0r:#9b9c9e;--g1:#9be9a8;--g1l:#7fbf8a;--g1r:#669a6f;--g2:#40c463;--g2l:#34a151;--g2r:#2a8141;--g3:#30a14e;--g3l:#278440;--g3r:#206a33;--g4:#216e39;--g4l:#1b5a2f;--g4r:#164926}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.faint{fill:var(--faint)}.accent{fill:var(--accent)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}.warn{fill:var(--warn)}.purser{fill:var(--purser)}
+.s-muted{stroke:var(--muted)}.s-line{stroke:var(--line)}.s-ok{stroke:var(--ok)}.s-bad{stroke:var(--bad)}.s-warn{stroke:var(--warn)}.s-accent{stroke:var(--accent)}.s-track{stroke:var(--track)}
+.title{font-size:15px;font-weight:600}.label{font-size:12px}.small{font-size:11px}.big{font-size:22px;font-weight:600}.num{font-size:20px;font-weight:600}
+.rise{transform-box:fill-box;transform-origin:50% 100%;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.dot{animation:dot 2.4s ease-in-out infinite}
+@keyframes dot{0%,100%{opacity:1}50%{opacity:.35}}
+.t-ink{fill:#e6edf3}.t-dim{fill:#8b98ad}.t-faint{fill:#5b6880}.t-blue{fill:#5996f9}.t-ok{fill:#34d399}.t-bad{fill:#fb7185}.t-warn{fill:#fbbf24}.t-sky{fill:#38bdf8}
+.term{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:13px}
+.frame{fill:#0b1220;stroke:var(--frame)}
+.type{animation:type .9s steps(36,end) both}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.cursor{animation:blink 1.1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+.m1,.m2,.m3,.m4,.m5{animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-fill-mode:both}
+.m1{animation-name:m1}.m2{animation-name:m2}.m3{animation-name:m3}.m4{animation-name:m4}.m5{animation-name:m5}
+@keyframes m1{0%{opacity:0;transform:translateY(6px)}6%,94%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes m2{0%,8%{opacity:0}14%,94%{opacity:1}100%{opacity:0}}
+@keyframes m3{0%,26%{opacity:0;transform:scale(1.6)}31%{opacity:1;transform:scale(.94)}34%,94%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@keyframes m4{0%,42%{opacity:0;transform:translateY(6px)}48%,94%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes m5{0%,56%{opacity:0;transform:scale(1.6)}61%{opacity:1;transform:scale(.94)}64%,94%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.stamp{transform-box:fill-box;transform-origin:50% 50%}
+.ring{transform-box:fill-box;transform-origin:50% 50%;animation:ring 10s ease-out infinite both;opacity:0}
+.ring2{animation-delay:.35s}
+@keyframes ring{0%,12%{opacity:0;transform:scale(.6)}14%{opacity:.9;transform:scale(.7)}28%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+.flash{animation:flash 10s ease-out infinite both;opacity:0}
+@keyframes flash{0%,58%{opacity:0}60%{opacity:.55}66%{opacity:.12}70%{opacity:.4}78%,94%{opacity:.14}100%{opacity:0}}
+.scan{animation:scan 10s ease-in-out infinite both}
+@keyframes scan{0%,12%{opacity:.5}18%{opacity:1}24%{opacity:.6}30%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.ring{opacity:0}.flash{opacity:.14}}
+.pill-ok{fill:var(--ok);fill-opacity:.12;stroke:var(--ok);stroke-opacity:.45}.pilltext-ok{fill:var(--ok);font-weight:600}
+.pill-bad{fill:var(--bad);fill-opacity:.12;stroke:var(--bad);stroke-opacity:.45}.pilltext-bad{fill:var(--bad);font-weight:600}
+.pill-warn{fill:var(--warn);fill-opacity:.12;stroke:var(--warn);stroke-opacity:.45}.pilltext-warn{fill:var(--warn);font-weight:600}
+.pill-accent{fill:var(--accent);fill-opacity:.12;stroke:var(--accent);stroke-opacity:.45}.pilltext-accent{fill:var(--accent);font-weight:600}
+.pill-muted{fill:var(--muted);fill-opacity:.12;stroke:var(--muted);stroke-opacity:.45}.pilltext-muted{fill:var(--muted);font-weight:600}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<rect class="frame" x=".5" y=".5" width="399" height="689" rx="12"/>
+<path d="M1 40h398" stroke="#1e2a44"/>
+<svg x="12" y="10" width="20" height="20" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="9" fill="#f0f3f6"/><g transform="translate(7 7) scale(0.6666667)" fill="none" stroke="#0b1220" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/></g></svg>
+<text class="term t-ink" style="font-size:13px;font-weight:600" x="40" y="25">purser <tspan class="t-faint">—</tspan> command centre</text>
+<rect x="324" y="11" width="62" height="19" rx="9.5" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".6"/><text class="term t-warn" style="font-size:10.5px" x="355" y="24.5" text-anchor="middle">test only</text>
+<text class="term type" style="font-size:12px;animation-delay:.05s" x="18" y="70"><tspan class="t-ok">~</tspan><tspan class="t-blue"> $ </tspan><tspan class="t-ink">purser status --live</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:0.30s" x="18" y="91"><tspan class="t-blue">site</tspan><tspan class="t-ink" x="75.8">kit11.max-31b.workers.dev</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:0.44s" x="18" y="112"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ok dot">● </tspan><tspan class="t-ink">up </tspan><tspan class="t-dim">build 052d534e5990</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:0.58s" x="18" y="133"><tspan class="t-blue">engine</tspan><tspan class="t-ink" x="75.8">purser-try.max-31b.workers.dev</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:0.72s" x="18" y="154"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ok dot">● </tspan><tspan class="t-ink">ok </tspan><tspan class="t-dim">build 052d534e5990</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:0.86s" x="18" y="175"><tspan class="t-blue">headers</tspan><tspan class="t-ink" x="75.8">Mozilla Observatory</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.00s" x="18" y="196"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ok">A+ · A+</tspan><tspan class="t-dim">  12/12 tests each</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.14s" x="18" y="217"><tspan class="t-blue">supply</tspan><tspan class="t-ink" x="75.8">OpenSSF Scorecard</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.28s" x="18" y="238"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ink">7.6</tspan><tspan class="t-dim"> / 10</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.42s" x="18" y="259"><tspan class="t-blue">attacks</tspan><tspan class="t-ink" x="75.8">payment path stopped</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.56s" x="18" y="280"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ok">53 of 53</tspan><tspan class="t-dim">  0 moved money</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.70s" x="18" y="301"><tspan class="t-blue">mutants</tspan><tspan class="t-ink" x="75.8">planted bugs caught</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.84s" x="18" y="322"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ok">4,502 of 4,502</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:1.98s" x="18" y="343"><tspan class="t-blue">tests</tspan><tspan class="t-ink" x="75.8">passing, last full run</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:2.12s" x="18" y="364"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-ink">10,239</tspan><tspan class="t-dim">  20 Nov</tspan></tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:2.26s" x="18" y="385"><tspan class="t-blue">money</tspan><tspan class="t-ink" x="75.8">test only</tspan></text>
+<text class="term type" style="font-size:12px;animation-delay:2.40s" x="18" y="406"><tspan class="t-blue"></tspan><tspan x="75.8"><tspan class="t-warn">sandbox</tspan><tspan class="t-dim">  nothing real moves</tspan></tspan></text>
+<path d="M18 428h364" stroke="#1e2a44"/>
+<g>
+<text class="term t-faint" style="font-size:11px" x="24" y="454">replay · recorded /try walk · 21 Nov</text>
+<text class="t-dim" style="font-size:11.5px" x="24" y="473">BTX-2026-21 · Bergtex Textil GmbH</text>
+<g class="m1"><text class="big t-ink" x="24" y="502">EUR 1,850.00</text>
+<text class="t-dim" style="font-size:11.5px" x="24" y="520">over the agent's EUR 500.00 limit: the CFO decides</text></g>
+<g class="m2">
+<circle class="ring" cx="50" cy="550" r="17" fill="none" stroke="#5996f9" stroke-width="2"/>
+<circle class="ring ring2" cx="50" cy="550" r="17" fill="none" stroke="#5996f9" stroke-width="1.5"/>
+<circle class="scan" cx="50" cy="550" r="15" fill="#5996f9" fill-opacity=".16" stroke="#5996f9" stroke-width="1.5"/>
+<g transform="translate(41 541)" fill="none" stroke="#5996f9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 5V2.5A1.5 1.5 0 0 1 2.5 1H5M13 1h2.5A1.5 1.5 0 0 1 17 2.5V5M17 13v2.5a1.5 1.5 0 0 1-1.5 1.5H13M5 17H2.5A1.5 1.5 0 0 1 1 15.5V13"/><path d="M6 6.5v1.5M12 6.5v1.5M9 6.5v4H8M6.2 12.4a4 4 0 0 0 5.6 0"/></g>
+<text class="t-ink" style="font-size:12.5px;font-weight:600" x="76" y="546">CFO signs the exact terms</text>
+<text class="term t-sky" style="font-size:11px" x="76" y="561">sha-256 0c4ce29d…b4b1</text>
+<text class="t-faint" style="font-size:10.5px" x="76" y="575">passkey: a virtual test passkey in this walk</text></g>
+<g class="m3 stamp"><rect x="302" y="484" width="74" height="24" rx="5" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-width="1.5"/><text class="t-ok" style="font-size:12.5px;font-weight:700;letter-spacing:.08em" x="339" y="500.5" text-anchor="middle">✓ PAID</text></g>
+<g class="m4"><rect class="flash" x="14" y="590" width="372" height="50" rx="7" fill="#fb7185"/>
+<text class="big t-ink" x="24" y="618">EUR 1,850.01</text>
+<text class="t-dim" style="font-size:11.5px" x="24" y="634">one cent more: not the signed hash, nothing paid</text></g>
+<g class="m5 stamp"><rect x="284" y="600" width="92" height="24" rx="5" fill="#fb7185" fill-opacity=".16" stroke="#fb7185" stroke-width="1.5"/><text class="t-bad" style="font-size:12.5px;font-weight:700;letter-spacing:.08em" x="330" y="616.5" text-anchor="middle">✗ REFUSED</text></g>
+<text class="t-faint" style="font-size:10.5px" x="24" y="662">Airwallex sandbox: PAID by its simulation.</text>
+<text class="t-faint" style="font-size:10.5px" x="24" y="676">The refusal came before any transfer. Test money.</text>
+</g>
+</svg>

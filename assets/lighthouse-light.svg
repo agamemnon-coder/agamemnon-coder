@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-labelledby="t d">
+<title id="t">Lighthouse scores</title>
+<desc id="d">Lighthouse 13.6.0, mobile, measured 30 Nov 2026 (Lighthouse CLI 13.6.0, run locally in headless Chromium (mobile preset, simulated throttling), 3 runs per page, median per category; the network path ran through a cloud container proxy). https://kit11.max-31b.workers.dev/home: performance 70, accessibility 100, best practices 100, SEO 92; https://purser-try.max-31b.workers.dev/: performance 83, accessibility 100, best practices 100, SEO 100.</desc>
+<style>
+svg{--fg:#1f2328;--muted:#59636e;--faint:#818b98;--line:#d1d9e0;--subtle:#f6f8fa;--accent:#0969da;--ok:#1a7f37;--bad:#cf222e;--warn:#9a6700;--purser:#246bdd;--track:#e6eaef;--frame:#d1d9e0;--shadow:rgba(31,35,40,.18);--g0:#ebedf0;--g0l:#c1c2c5;--g0r:#9b9c9e;--g1:#9be9a8;--g1l:#7fbf8a;--g1r:#669a6f;--g2:#40c463;--g2l:#34a151;--g2r:#2a8141;--g3:#30a14e;--g3l:#278440;--g3r:#206a33;--g4:#216e39;--g4l:#1b5a2f;--g4r:#164926}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.faint{fill:var(--faint)}.accent{fill:var(--accent)}.ok{fill:var(--ok)}.bad{fill:var(--bad)}.warn{fill:var(--warn)}.purser{fill:var(--purser)}
+.s-muted{stroke:var(--muted)}.s-line{stroke:var(--line)}.s-ok{stroke:var(--ok)}.s-bad{stroke:var(--bad)}.s-warn{stroke:var(--warn)}.s-accent{stroke:var(--accent)}.s-track{stroke:var(--track)}
+.title{font-size:15px;font-weight:600}.label{font-size:12px}.small{font-size:11px}.big{font-size:22px;font-weight:600}.num{font-size:20px;font-weight:600}
+.rise{transform-box:fill-box;transform-origin:50% 100%;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.fade{animation:fade .6s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.dot{animation:dot 2.4s ease-in-out infinite}
+@keyframes dot{0%,100%{opacity:1}50%{opacity:.35}}
+.arc{animation:arc 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arc{from{stroke-dashoffset:119.38}to{stroke-dashoffset:var(--off)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<g transform="translate(4 6)" class="s-muted"><path d="M2.5 11.5a5.5 5.5 0 1 1 11 0" fill="none" stroke-width="1.5" stroke-linecap="round"/><path d="m8 11.5 2.6-3.4" stroke-width="1.5" stroke-linecap="round"/></g><text class="title" x="28" y="19">Lighthouse</text>
+<text class="small muted" x="394" y="19" text-anchor="end">mobile · median of 3</text>
+<text class="label" style="font-weight:600" x="4" y="64">kit11</text><text class="small muted" x="4" y="80">/home</text>
+<circle class="s-track" cx="176" cy="68" r="19" fill="none" stroke-width="4"/>
+<circle class="s-warn arc" style="--off:35.81;animation-delay:0.20s" cx="176" cy="68" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="35.81" transform="rotate(-90 176 68)"/>
+<text class="warn" style="font-size:13px;font-weight:700" x="176" y="72.5" text-anchor="middle">70</text><text class="small muted" x="176" y="104" text-anchor="middle">Perf.</text>
+<circle class="s-track" cx="234" cy="68" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:0.00;animation-delay:0.28s" cx="234" cy="68" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="0.00" transform="rotate(-90 234 68)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="234" y="72.5" text-anchor="middle">100</text><text class="small muted" x="234" y="104" text-anchor="middle">A11y</text>
+<circle class="s-track" cx="292" cy="68" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:0.00;animation-delay:0.36s" cx="292" cy="68" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="0.00" transform="rotate(-90 292 68)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="292" y="72.5" text-anchor="middle">100</text><text class="small muted" x="292" y="104" text-anchor="middle">Best pr.</text>
+<circle class="s-track" cx="350" cy="68" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:9.55;animation-delay:0.44s" cx="350" cy="68" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="9.55" transform="rotate(-90 350 68)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="350" y="72.5" text-anchor="middle">92</text><text class="small muted" x="350" y="104" text-anchor="middle">SEO</text>
+<text class="label" style="font-weight:600" x="4" y="150">purser-try</text><text class="small muted" x="4" y="166">console</text>
+<circle class="s-track" cx="176" cy="154" r="19" fill="none" stroke-width="4"/>
+<circle class="s-warn arc" style="--off:20.29;animation-delay:0.52s" cx="176" cy="154" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="20.29" transform="rotate(-90 176 154)"/>
+<text class="warn" style="font-size:13px;font-weight:700" x="176" y="158.5" text-anchor="middle">83</text><text class="small muted" x="176" y="190" text-anchor="middle">Perf.</text>
+<circle class="s-track" cx="234" cy="154" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:0.00;animation-delay:0.60s" cx="234" cy="154" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="0.00" transform="rotate(-90 234 154)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="234" y="158.5" text-anchor="middle">100</text><text class="small muted" x="234" y="190" text-anchor="middle">A11y</text>
+<circle class="s-track" cx="292" cy="154" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:0.00;animation-delay:0.68s" cx="292" cy="154" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="0.00" transform="rotate(-90 292 154)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="292" y="158.5" text-anchor="middle">100</text><text class="small muted" x="292" y="190" text-anchor="middle">Best pr.</text>
+<circle class="s-track" cx="350" cy="154" r="19" fill="none" stroke-width="4"/>
+<circle class="s-ok arc" style="--off:0.00;animation-delay:0.76s" cx="350" cy="154" r="19" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="0.00" transform="rotate(-90 350 154)"/>
+<text class="ok" style="font-size:13px;font-weight:700" x="350" y="158.5" text-anchor="middle">100</text><text class="small muted" x="350" y="190" text-anchor="middle">SEO</text>
+<text class="small faint" x="4" y="244">Lighthouse 13.6.0 · measured 30 Nov 2026 · local headless Chromium</text>
+</svg>
