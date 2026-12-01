@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-labelledby="t d">
 <title id="t">Proof, from the records</title>
-<desc id="d">55 of 55 attacks on the payment path stopped (0 moved money · harness, rails simulated); 4,502 of 4,502 planted bugs caught (mutation testing, 16 module groups); 128 of 128 attacks on the /try API held (red team, local servers, 19 Nov); 10,239 tests passing (last full run, 20 Nov); All 66 one-cent changes refused after approval (public /try walks); All 132 Airwallex transfers PAID from /try (PAID by the sandbox's simulation). Read from the records of agamemnon-coder/x402-business-agents at 27467cca4. Test money only.</desc>
+<desc id="d">55 of 55 attacks on the payment path stopped (0 moved money · harness, rails simulated); 4,502 of 4,502 planted bugs caught (mutation testing, 16 module groups); 128 of 128 attacks on the /try API held (red team, local servers, 19 Nov); 10,239 tests passing (last full run, 20 Nov); All 66 one-cent changes refused after approval (public /try walks); All 132 Airwallex transfers PAID from /try (PAID by the sandbox's simulation). Read from the records of agamemnon-coder/x402-business-agents at 937af4925. Test money only.</desc>
 <style>
 svg{--fg:#1f2328;--muted:#59636e;--faint:#818b98;--line:#d1d9e0;--subtle:#f6f8fa;--accent:#0969da;--ok:#1a7f37;--bad:#cf222e;--warn:#9a6700;--purser:#246bdd;--track:#e6eaef;--frame:#d1d9e0;--shadow:rgba(31,35,40,.18);--g0:#ebedf0;--g0l:#c1c2c5;--g0r:#9b9c9e;--g1:#9be9a8;--g1l:#7fbf8a;--g1r:#669a6f;--g2:#40c463;--g2l:#34a151;--g2r:#2a8141;--g3:#30a14e;--g3l:#278440;--g3r:#206a33;--g4:#216e39;--g4l:#1b5a2f;--g4r:#164926}
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
@@ -42,5 +42,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text class="label warn" style="font-weight:700" x="4" y="210">All 132</text>
 <text class="label" x="112" y="210">Airwallex transfers PAID from /try</text>
 <text class="small muted" x="112" y="224">PAID by the sandbox's simulation</text></g>
-<text class="small faint" x="4" y="244">records @ 27467cc · <tspan class="ok">green</tspan>: offline tests · <tspan class="warn">amber</tspan>: sandbox runs</text>
+<text class="small faint" x="4" y="244">records @ 937af49 · <tspan class="ok">green</tspan>: offline tests · <tspan class="warn">amber</tspan>: sandbox runs</text>
 </svg>

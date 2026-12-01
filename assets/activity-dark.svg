@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-labelledby="t d">
 <title id="t">Repo activity: x402-business-agents</title>
-<desc id="d">agamemnon-coder/x402-business-agents: 3,996 commits on main all time, 3,996 in 2026, 469 pull requests merged, 13 releases (latest v1.6.0). Commits by weekday, Monday to Sunday (UTC): 553, 117, 107, 1,577, 881, 495, 266. From the GitHub REST API.</desc>
+<desc id="d">agamemnon-coder/x402-business-agents: 4,040 commits on main all time, 4,040 in 2026, 482 pull requests merged, 13 releases (latest v1.6.0). Commits by weekday, Monday to Sunday (UTC): 556, 158, 107, 1,577, 881, 495, 266. From the GitHub REST API.</desc>
 <style>
 svg{--fg:#f0f6fc;--muted:#9198a1;--faint:#6e7681;--line:#3d444d;--subtle:#151b23;--accent:#4493f8;--ok:#3fb950;--bad:#f85149;--warn:#d29922;--purser:#5996f9;--track:#262c36;--frame:#3d444d;--shadow:rgba(1,4,9,.6);--g0:#1c2128;--g0l:#171b21;--g0r:#12161a;--g1:#0e4429;--g1l:#0b3822;--g1r:#092d1b;--g2:#006d32;--g2l:#005929;--g2r:#004821;--g3:#26a641;--g3l:#1f8835;--g3r:#196e2b;--g4:#39d353;--g4l:#2fad44;--g4r:#268b37}
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
@@ -18,15 +18,15 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <g transform="translate(4 6)" class="s-muted"><circle cx="8" cy="8" r="2.8" fill="none" stroke-width="1.5"/><path d="M1 8h4.2M10.8 8H15" stroke-width="1.5" stroke-linecap="round"/></g><text class="title" x="28" y="19">Repo activity · x402-business-agents</text>
-<g class="fade" style="animation-delay:0.1s"><text class="num" x="4" y="52">3,996</text><text class="small muted" x="4" y="69">commits on main, all time</text></g>
-<g class="fade" style="animation-delay:0.22s"><text class="num" x="204" y="52">3,996</text><text class="small muted" x="204" y="69">commits in 2026</text></g>
-<g class="fade" style="animation-delay:0.33999999999999997s"><text class="num" x="4" y="102">469</text><text class="small muted" x="4" y="119">pull requests merged</text></g>
+<g class="fade" style="animation-delay:0.1s"><text class="num" x="4" y="52">4,040</text><text class="small muted" x="4" y="69">commits on main, all time</text></g>
+<g class="fade" style="animation-delay:0.22s"><text class="num" x="204" y="52">4,040</text><text class="small muted" x="204" y="69">commits in 2026</text></g>
+<g class="fade" style="animation-delay:0.33999999999999997s"><text class="num" x="4" y="102">482</text><text class="small muted" x="4" y="119">pull requests merged</text></g>
 <g class="fade" style="animation-delay:0.45999999999999996s"><text class="num" x="204" y="102">13</text><text class="small muted" x="204" y="119">releases · latest v1.6.0</text></g>
 <text class="small muted" x="4" y="146">weekly rhythm: commits by weekday (UTC)</text>
 <rect class="rise" style="fill:var(--g2);animation-delay:0.40s" x="8" y="206" width="40" height="18" rx="3"/>
-<text class="small muted" x="28" y="238" text-anchor="middle">Mon</text><text class="small faint" x="28" y="202" text-anchor="middle">553</text>
-<rect class="rise" style="fill:var(--g1);animation-delay:0.47s" x="63" y="220" width="40" height="4" rx="3"/>
-<text class="small muted" x="83" y="238" text-anchor="middle">Tue</text><text class="small faint" x="83" y="216" text-anchor="middle">117</text>
+<text class="small muted" x="28" y="238" text-anchor="middle">Mon</text><text class="small faint" x="28" y="202" text-anchor="middle">556</text>
+<rect class="rise" style="fill:var(--g1);animation-delay:0.47s" x="63" y="219" width="40" height="5" rx="3"/>
+<text class="small muted" x="83" y="238" text-anchor="middle">Tue</text><text class="small faint" x="83" y="215" text-anchor="middle">158</text>
 <rect class="rise" style="fill:var(--g1);animation-delay:0.54s" x="118" y="221" width="40" height="3" rx="3"/>
 <text class="small muted" x="138" y="238" text-anchor="middle">Wed</text><text class="small faint" x="138" y="217" text-anchor="middle">107</text>
 <rect class="rise" style="fill:var(--g4);animation-delay:0.61s" x="173" y="174" width="40" height="50" rx="3"/>
