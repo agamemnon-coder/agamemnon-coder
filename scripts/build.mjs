@@ -653,6 +653,8 @@ ${pic("hero", `purser — command centre. ${heroDesc(d)}`, { width: "100%", href
 
 **Finalist · Airwallex Agentic Banking Hackathon**
 
+Featured by Airwallex in [*What We Learned at the Airwallex Agentic Banking Hackathon: Closing the Trust Gap in AI Payments*](https://www.linkedin.com/pulse/what-we-learned-airwallex-agentic-banking-hackathon-closing-dan-kim-liuhc) · Dan Kim, Global VP Product · 30 Nov 2026
+
 [Try it](${SITE}/try) &nbsp;·&nbsp; [Proof](${SITE}/proof) &nbsp;·&nbsp; [Repo](${REPO_URL}) &nbsp;·&nbsp; [Security](${REPO_URL}/security/policy)
 
 ${pic("live", `Live systems. ${L.slice(0, 4).map((l) => `${l.k}: ${l.a} ${l.v.map((v) => v[0]).join("").replace(/●\s*/, "")}`).join("; ")}.`, { width: 400, href: `${SITE}/home` })}
