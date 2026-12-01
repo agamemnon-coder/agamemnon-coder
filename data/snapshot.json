@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-11-30T16:26:34.302Z",
+  "checked_at": "2026-12-01T07:15:57.579Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "052d534e5990",
-   "built_at": "2026-11-30T14:32:39.878Z"
+   "sha": "27467cca4071",
+   "built_at": "2026-12-01T06:30:58.523Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "052d534e5990",
-   "built_at": "2026-11-30T14:32:39.878Z"
+   "sha": "27467cca4071",
+   "built_at": "2026-12-01T06:30:58.523Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-11-30T16:26:34.943Z"
+    "scanned_at": "2026-12-01T07:14:58.911Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,20 +34,20 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-11-30T16:26:35.697Z"
+    "scanned_at": "2026-12-01T07:14:59.541Z"
    }
   },
   "scorecard": {
    "score": 7.6,
-   "date": "2026-11-30T15:58:11Z",
-   "commit": "c76e6d4d6629adb6a8d4535834d50f144f42fc9c"
+   "date": "2026-12-01T06:30:57Z",
+   "commit": "27467cca40719de278ee073fc0c02e5c50994935"
   }
  },
  "proof": {
-  "commit": "c76e6d4d6629adb6a8d4535834d50f144f42fc9c",
+  "commit": "27467cca40719de278ee073fc0c02e5c50994935",
   "zeroTrust": {
-   "run": 53,
-   "stopped": 53,
+   "run": 55,
+   "stopped": 55,
    "moved": 0,
    "layers": 6
   },
@@ -98,19 +98,19 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-11-30T16:13:55Z",
+  "pushed_at": "2026-12-01T07:14:45Z",
   "year": 2026,
-  "commits_all": 3865,
-  "commits_year": 3865,
-  "prs_merged": 464,
-  "releases": 12,
+  "commits_all": 3996,
+  "commits_year": 3996,
+  "prs_merged": 469,
+  "releases": 13,
   "latest_release": {
-   "tag": "v1.5.4",
-   "date": "2026-11-27T12:40:28Z"
+   "tag": "v1.6.0",
+   "date": "2026-12-01T06:17:37Z"
   },
   "weekdays": [
-   429,
-   110,
+   553,
+   117,
    107,
    1577,
    881,
@@ -122,9 +122,9 @@
    2,
    8,
    5,
-   56,
-   110,
-   143,
+   59,
+   113,
+   144,
    154,
    129,
    241,
@@ -132,19 +132,20 @@
    344,
    396,
    308,
-   323,
-   245,
-   255,
-   211,
-   205,
-   183,
-   121,
-   63,
+   334,
+   266,
+   290,
+   223,
+   237,
+   190,
+   125,
+   65,
    58,
    14
   ],
   "days": {
-   "2026-11-30": 76,
+   "2026-12-01": 7,
+   "2026-11-30": 200,
    "2026-11-29": 31,
    "2026-11-28": 10,
    "2026-11-27": 67,
@@ -175,8 +176,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 30,
-  "streak_current": 5,
+  "active_days": 31,
+  "streak_current": 6,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -200,11 +201,15 @@
     "pct": 0.1
    },
    {
-    "name": "TLA",
+    "name": "JavaScript",
     "pct": 0.1
    },
    {
-    "name": "JavaScript",
+    "name": "Python",
+    "pct": 0.1
+   },
+   {
+    "name": "TLA",
     "pct": 0.1
    },
    {
@@ -212,15 +217,11 @@
     "pct": 0
    },
    {
-    "name": "Python",
+    "name": "Shell",
     "pct": 0
    },
    {
     "name": "Solidity",
-    "pct": 0
-   },
-   {
-    "name": "Shell",
     "pct": 0
    }
   ]
