@@ -653,7 +653,7 @@ ${pic("hero", `purser — command centre. ${heroDesc(d)}`, { width: "100%", href
 
 **Finalist · Airwallex Agentic Banking Hackathon**
 
-Featured by Airwallex in [*What We Learned at the Airwallex Agentic Banking Hackathon: Closing the Trust Gap in AI Payments*](https://www.linkedin.com/pulse/what-we-learned-airwallex-agentic-banking-hackathon-closing-dan-kim-liuhc) · Dan Kim, Global VP Product · 30 Nov 2026
+Featured by Airwallex in [*What We Learned at the Airwallex Agentic Banking Hackathon: Closing the Trust Gap in AI Payments*](https://www.linkedin.com/pulse/what-we-learned-airwallex-agentic-banking-hackathon-closing-dan-kim-liuhc) · Dan Kim, VP Product Partnerships · 30 Nov 2026
 
 [Try it](${SITE}/try) &nbsp;·&nbsp; [Proof](${SITE}/proof) &nbsp;·&nbsp; [Repo](${REPO_URL}) &nbsp;·&nbsp; [Security](${REPO_URL}/security/policy)
 
