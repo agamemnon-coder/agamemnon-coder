@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-01T23:56:05.488Z",
+  "checked_at": "2026-12-03T05:05:47.433Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "52fe474e4e05",
-   "built_at": "2026-12-01T20:47:55.298Z"
+   "sha": "31244f541d87",
+   "built_at": "2026-12-02T15:40:24.333Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "52fe474e4e05",
-   "built_at": "2026-12-01T20:47:55.298Z"
+   "sha": "31244f541d87",
+   "built_at": "2026-12-02T15:40:24.333Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-01T23:56:06.398Z"
+    "scanned_at": "2026-12-03T05:05:48.020Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-01T23:56:07.387Z"
+    "scanned_at": "2026-12-03T05:05:49.137Z"
    }
   },
   "scorecard": {
-   "score": 7.7,
-   "date": "2026-12-01T21:35:52Z",
-   "commit": "937af4925388e2f4531983f3bb894ccc48341fe3"
+   "score": 7.8,
+   "date": "2026-12-02T15:39:48Z",
+   "commit": "31244f541d87217abb92e152c5ecc1bade1b60fe"
   }
  },
  "proof": {
-  "commit": "937af4925388e2f4531983f3bb894ccc48341fe3",
+  "commit": "31244f541d87217abb92e152c5ecc1bade1b60fe",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -68,14 +68,14 @@
    "checked": "2026-11-19"
   },
   "cent": {
-   "fig": "All 66",
+   "fig": "66",
    "label": "attempted one-cent changes refused after approval",
    "note": "The public /try, 19 Nov to 21 Nov; a virtual test passkey signed. 1 walk stopped before that step.",
    "asOf": "2026-11-21"
   },
   "transfers": {
-   "fig": "All 132",
-   "label": "Airwallex transfers PAID from the public /try",
+   "fig": "132",
+   "label": "Airwallex sandbox transfers PAID from the public /try",
    "note": "67 walks as a visitor, 19 Nov to 21 Nov; PAID by the sandbox's simulation.",
    "asOf": "2026-11-21"
   },
@@ -98,20 +98,20 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-01T21:35:38Z",
+  "pushed_at": "2026-12-03T04:14:51Z",
   "year": 2026,
-  "commits_all": 4040,
-  "commits_year": 4040,
-  "prs_merged": 482,
-  "releases": 13,
+  "commits_all": 4232,
+  "commits_year": 4232,
+  "prs_merged": 487,
+  "releases": 15,
   "latest_release": {
-   "tag": "v1.6.0",
-   "date": "2026-12-01T06:17:37Z"
+   "tag": "v1.6.1",
+   "date": "2026-12-02T18:50:55Z"
   },
   "weekdays": [
    556,
    158,
-   107,
+   299,
    1577,
    881,
    495,
@@ -124,16 +124,16 @@
    5,
    59,
    113,
-   145,
-   159,
-   133,
-   241,
-   281,
-   353,
-   399,
-   309,
-   336,
-   266,
+   152,
+   169,
+   172,
+   262,
+   294,
+   370,
+   442,
+   335,
+   340,
+   278,
    290,
    229,
    238,
@@ -144,6 +144,7 @@
    14
   ],
   "days": {
+   "2026-12-02": 192,
    "2026-12-01": 48,
    "2026-11-30": 203,
    "2026-11-29": 31,
@@ -176,8 +177,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 31,
-  "streak_current": 6,
+  "active_days": 32,
+  "streak_current": 7,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -186,7 +187,7 @@
   "languages": [
    {
     "name": "TypeScript",
-    "pct": 98.2
+    "pct": 98.3
    },
    {
     "name": "HTML",
@@ -197,11 +198,11 @@
     "pct": 0.2
    },
    {
-    "name": "CSS",
+    "name": "JavaScript",
     "pct": 0.1
    },
    {
-    "name": "JavaScript",
+    "name": "CSS",
     "pct": 0.1
    },
    {
@@ -213,11 +214,11 @@
     "pct": 0.1
    },
    {
-    "name": "Open Policy Agent",
+    "name": "Shell",
     "pct": 0
    },
    {
-    "name": "Shell",
+    "name": "Open Policy Agent",
     "pct": 0
    },
    {
