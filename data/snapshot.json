@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-04T05:59:14.307Z",
+  "checked_at": "2026-12-05T14:25:08.780Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "6a1883c7a8c3",
-   "built_at": "2026-12-03T17:31:09.890Z"
+   "sha": "c3f575e026db",
+   "built_at": "2026-12-05T14:06:57.406Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "6a1883c7a8c3",
-   "built_at": "2026-12-03T17:31:09.890Z"
+   "sha": "c3f575e026db",
+   "built_at": "2026-12-05T14:06:57.406Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-04T05:59:14.714Z"
+    "scanned_at": "2026-12-05T14:25:08.963Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-04T05:59:15.862Z"
+    "scanned_at": "2026-12-05T14:25:10.112Z"
    }
   },
   "scorecard": {
-   "score": 7.8,
-   "date": "2026-12-03T17:51:45Z",
-   "commit": "d99a1f6111a793ab904c7c8e79d18f7b9ece7d8c"
+   "score": 6.9,
+   "date": "2026-12-05T13:59:35Z",
+   "commit": "c3f575e026db98e26cc0266d89a64fd0c7091517"
   }
  },
  "proof": {
-  "commit": "d99a1f6111a793ab904c7c8e79d18f7b9ece7d8c",
+  "commit": "c3f575e026db98e26cc0266d89a64fd0c7091517",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -58,9 +58,9 @@
    "measured": "2026-11-29"
   },
   "tests": {
-   "passed": 10239,
-   "total": 10244,
-   "date": "2026-11-20"
+   "passed": 15726,
+   "total": 15772,
+   "date": "2026-12-04"
   },
   "redteam": {
    "attacks": 128,
@@ -98,23 +98,23 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-03T17:51:27Z",
+  "pushed_at": "2026-12-05T14:06:02Z",
   "year": 2026,
-  "commits_all": 4290,
-  "commits_year": 4290,
-  "prs_merged": 492,
-  "releases": 16,
+  "commits_all": 4797,
+  "commits_year": 4797,
+  "prs_merged": 507,
+  "releases": 17,
   "latest_release": {
-   "tag": "v1.7.1",
-   "date": "2026-12-03T17:46:51Z"
+   "tag": "v1.8.1",
+   "date": "2026-12-05T09:35:52Z"
   },
   "weekdays": [
    556,
    158,
    299,
    1635,
-   881,
-   495,
+   1319,
+   564,
    266
   ],
   "hours": [
@@ -123,27 +123,29 @@
    8,
    5,
    59,
-   113,
-   159,
-   172,
-   172,
-   262,
-   294,
+   116,
+   165,
+   202,
+   190,
+   346,
+   377,
+   449,
+   461,
+   384,
    370,
-   442,
-   335,
-   344,
-   305,
-   302,
-   234,
-   238,
-   192,
-   131,
-   68,
-   58,
-   14
+   334,
+   327,
+   249,
+   246,
+   206,
+   138,
+   75,
+   60,
+   17
   ],
   "days": {
+   "2026-12-05": 69,
+   "2026-12-04": 438,
    "2026-12-03": 58,
    "2026-12-02": 192,
    "2026-12-01": 48,
@@ -178,8 +180,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 33,
-  "streak_current": 8,
+  "active_days": 35,
+  "streak_current": 10,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -188,26 +190,30 @@
   "languages": [
    {
     "name": "TypeScript",
-    "pct": 98.3
+    "pct": 95.8
+   },
+   {
+    "name": "Rust",
+    "pct": 1.3
    },
    {
     "name": "HTML",
     "pct": 1.1
    },
    {
-    "name": "Dafny",
-    "pct": 0.2
+    "name": "Shell",
+    "pct": 0.7
    },
    {
     "name": "JavaScript",
-    "pct": 0.1
+    "pct": 0.3
    },
    {
     "name": "CSS",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
-    "name": "Python",
+    "name": "Dafny",
     "pct": 0.1
    },
    {
@@ -215,15 +221,35 @@
     "pct": 0.1
    },
    {
-    "name": "Shell",
-    "pct": 0
+    "name": "Python",
+    "pct": 0.1
+   },
+   {
+    "name": "PowerShell",
+    "pct": 0.1
    },
    {
     "name": "Open Policy Agent",
     "pct": 0
    },
    {
+    "name": "Swift",
+    "pct": 0
+   },
+   {
     "name": "Solidity",
+    "pct": 0
+   },
+   {
+    "name": "Dockerfile",
+    "pct": 0
+   },
+   {
+    "name": "C",
+    "pct": 0
+   },
+   {
+    "name": "RPC",
     "pct": 0
    }
   ]

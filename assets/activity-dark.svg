@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-labelledby="t d">
 <title id="t">Repo activity: x402-business-agents</title>
-<desc id="d">agamemnon-coder/x402-business-agents: 4,290 commits on main all time, 4,290 in 2026, 492 pull requests merged, 16 releases (latest v1.7.1). Commits by weekday, Monday to Sunday (UTC): 556, 158, 299, 1,635, 881, 495, 266. From the GitHub REST API.</desc>
+<desc id="d">agamemnon-coder/x402-business-agents: 4,797 commits on main all time, 4,797 in 2026, 507 pull requests merged, 17 releases (latest v1.8.1). Commits by weekday, Monday to Sunday (UTC): 556, 158, 299, 1,635, 1,319, 564, 266. From the GitHub REST API.</desc>
 <style>
 svg{--fg:#f0f6fc;--muted:#9198a1;--faint:#6e7681;--line:#3d444d;--subtle:#151b23;--accent:#4493f8;--ok:#3fb950;--bad:#f85149;--warn:#d29922;--purser:#5996f9;--track:#262c36;--frame:#3d444d;--shadow:rgba(1,4,9,.6);--g0:#1c2128;--g0l:#171b21;--g0r:#12161a;--g1:#0e4429;--g1l:#0b3822;--g1r:#092d1b;--g2:#006d32;--g2l:#005929;--g2r:#004821;--g3:#26a641;--g3l:#1f8835;--g3r:#196e2b;--g4:#39d353;--g4l:#2fad44;--g4r:#268b37}
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--fg)}
@@ -18,10 +18,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <g transform="translate(4 6)" class="s-muted"><circle cx="8" cy="8" r="2.8" fill="none" stroke-width="1.5"/><path d="M1 8h4.2M10.8 8H15" stroke-width="1.5" stroke-linecap="round"/></g><text class="title" x="28" y="19">Repo activity · x402-business-agents</text>
-<g class="fade" style="animation-delay:0.1s"><text class="num" x="4" y="52">4,290</text><text class="small muted" x="4" y="69">commits on main, all time</text></g>
-<g class="fade" style="animation-delay:0.22s"><text class="num" x="204" y="52">4,290</text><text class="small muted" x="204" y="69">commits in 2026</text></g>
-<g class="fade" style="animation-delay:0.33999999999999997s"><text class="num" x="4" y="102">492</text><text class="small muted" x="4" y="119">pull requests merged</text></g>
-<g class="fade" style="animation-delay:0.45999999999999996s"><text class="num" x="204" y="102">16</text><text class="small muted" x="204" y="119">releases · latest v1.7.1</text></g>
+<g class="fade" style="animation-delay:0.1s"><text class="num" x="4" y="52">4,797</text><text class="small muted" x="4" y="69">commits on main, all time</text></g>
+<g class="fade" style="animation-delay:0.22s"><text class="num" x="204" y="52">4,797</text><text class="small muted" x="204" y="69">commits in 2026</text></g>
+<g class="fade" style="animation-delay:0.33999999999999997s"><text class="num" x="4" y="102">507</text><text class="small muted" x="4" y="119">pull requests merged</text></g>
+<g class="fade" style="animation-delay:0.45999999999999996s"><text class="num" x="204" y="102">17</text><text class="small muted" x="204" y="119">releases · latest v1.8.1</text></g>
 <text class="small muted" x="4" y="146">weekly rhythm: commits by weekday (UTC)</text>
 <rect class="rise" style="fill:var(--g2);animation-delay:0.40s" x="8" y="207" width="40" height="17" rx="3"/>
 <text class="small muted" x="28" y="238" text-anchor="middle">Mon</text><text class="small faint" x="28" y="203" text-anchor="middle">556</text>
@@ -31,10 +31,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text class="small muted" x="138" y="238" text-anchor="middle">Wed</text><text class="small faint" x="138" y="211" text-anchor="middle">299</text>
 <rect class="rise" style="fill:var(--g4);animation-delay:0.61s" x="173" y="174" width="40" height="50" rx="3"/>
 <text class="small muted" x="193" y="238" text-anchor="middle">Thu</text><text class="small faint" x="193" y="170" text-anchor="middle">1,635</text>
-<rect class="rise" style="fill:var(--g3);animation-delay:0.68s" x="228" y="197" width="40" height="27" rx="3"/>
-<text class="small muted" x="248" y="238" text-anchor="middle">Fri</text><text class="small faint" x="248" y="193" text-anchor="middle">881</text>
-<rect class="rise" style="fill:var(--g2);animation-delay:0.75s" x="283" y="209" width="40" height="15" rx="3"/>
-<text class="small muted" x="303" y="238" text-anchor="middle">Sat</text><text class="small faint" x="303" y="205" text-anchor="middle">495</text>
+<rect class="rise" style="fill:var(--g4);animation-delay:0.68s" x="228" y="184" width="40" height="40" rx="3"/>
+<text class="small muted" x="248" y="238" text-anchor="middle">Fri</text><text class="small faint" x="248" y="180" text-anchor="middle">1,319</text>
+<rect class="rise" style="fill:var(--g2);animation-delay:0.75s" x="283" y="207" width="40" height="17" rx="3"/>
+<text class="small muted" x="303" y="238" text-anchor="middle">Sat</text><text class="small faint" x="303" y="203" text-anchor="middle">564</text>
 <rect class="rise" style="fill:var(--g1);animation-delay:0.82s" x="338" y="216" width="40" height="8" rx="3"/>
 <text class="small muted" x="358" y="238" text-anchor="middle">Sun</text><text class="small faint" x="358" y="212" text-anchor="middle">266</text>
 </svg>
