@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-05T14:25:08.780Z",
+  "checked_at": "2026-12-06T14:27:45.884Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "c3f575e026db",
-   "built_at": "2026-12-05T14:06:57.406Z"
+   "sha": "160308c056c8",
+   "built_at": "2026-12-05T21:53:56.770Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "c3f575e026db",
-   "built_at": "2026-12-05T14:06:57.406Z"
+   "sha": "160308c056c8",
+   "built_at": "2026-12-05T21:53:56.770Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-05T14:25:08.963Z"
+    "scanned_at": "2026-12-06T14:27:46.334Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-05T14:25:10.112Z"
+    "scanned_at": "2026-12-06T14:27:47.429Z"
    }
   },
   "scorecard": {
    "score": 6.9,
-   "date": "2026-12-05T13:59:35Z",
-   "commit": "c3f575e026db98e26cc0266d89a64fd0c7091517"
+   "date": "2026-12-05T21:51:23Z",
+   "commit": "160308c056c8fde41890aa9e071e8175d81c39a5"
   }
  },
  "proof": {
-  "commit": "c3f575e026db98e26cc0266d89a64fd0c7091517",
+  "commit": "160308c056c8fde41890aa9e071e8175d81c39a5",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,11 +98,11 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-05T14:06:02Z",
+  "pushed_at": "2026-12-06T10:52:37Z",
   "year": 2026,
-  "commits_all": 4797,
-  "commits_year": 4797,
-  "prs_merged": 507,
+  "commits_all": 4824,
+  "commits_year": 4824,
+  "prs_merged": 510,
   "releases": 17,
   "latest_release": {
    "tag": "v1.8.1",
@@ -114,7 +114,7 @@
    299,
    1635,
    1319,
-   564,
+   591,
    266
   ],
   "hours": [
@@ -128,23 +128,23 @@
    202,
    190,
    346,
-   377,
-   449,
-   461,
+   379,
+   457,
+   468,
    384,
-   370,
+   375,
    334,
    327,
-   249,
+   253,
    246,
    206,
    138,
-   75,
+   76,
    60,
    17
   ],
   "days": {
-   "2026-12-05": 69,
+   "2026-12-05": 96,
    "2026-12-04": 438,
    "2026-12-03": 58,
    "2026-12-02": 192,
@@ -202,7 +202,7 @@
    },
    {
     "name": "Shell",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "name": "JavaScript",
