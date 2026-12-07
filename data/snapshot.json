@@ -1,6 +1,6 @@
 {
  "live": {
-  "checked_at": "2026-12-06T14:27:45.884Z",
+  "checked_at": "2026-12-07T17:04:29.428Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-06T14:27:46.334Z"
+    "scanned_at": "2026-12-07T17:04:29.702Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-06T14:27:47.429Z"
+    "scanned_at": "2026-12-07T17:04:30.876Z"
    }
   },
   "scorecard": {
    "score": 6.9,
-   "date": "2026-12-05T21:51:23Z",
-   "commit": "160308c056c8fde41890aa9e071e8175d81c39a5"
+   "date": "2026-12-07T07:35:25Z",
+   "commit": "6f50f020041179015980449b0de2059b886e3741"
   }
  },
  "proof": {
-  "commit": "160308c056c8fde41890aa9e071e8175d81c39a5",
+  "commit": "6f50f020041179015980449b0de2059b886e3741",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,24 +98,24 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-06T10:52:37Z",
+  "pushed_at": "2026-12-07T12:05:26Z",
   "year": 2026,
-  "commits_all": 4824,
-  "commits_year": 4824,
-  "prs_merged": 510,
+  "commits_all": 4830,
+  "commits_year": 4830,
+  "prs_merged": 511,
   "releases": 17,
   "latest_release": {
    "tag": "v1.8.1",
    "date": "2026-12-05T09:35:52Z"
   },
   "weekdays": [
-   556,
+   558,
    158,
    299,
    1635,
    1319,
    591,
-   266
+   270
   ],
   "hours": [
    11,
@@ -125,15 +125,15 @@
    59,
    116,
    165,
-   202,
+   204,
    190,
    346,
-   379,
+   382,
    457,
    468,
    384,
    375,
-   334,
+   335,
    327,
    253,
    246,
@@ -144,6 +144,8 @@
    17
   ],
   "days": {
+   "2026-12-07": 2,
+   "2026-12-06": 4,
    "2026-12-05": 96,
    "2026-12-04": 438,
    "2026-12-03": 58,
@@ -180,8 +182,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 35,
-  "streak_current": 10,
+  "active_days": 37,
+  "streak_current": 12,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
