@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-10T20:55:53.697Z",
+  "checked_at": "2026-12-11T22:00:07.574Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "7c95bdf08fa6",
-   "built_at": "2026-12-10T18:35:07.724Z"
+   "sha": "9e400b3a1049",
+   "built_at": "2026-12-11T20:33:06.426Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "7c95bdf08fa6",
-   "built_at": "2026-12-10T18:35:07.724Z"
+   "sha": "9e400b3a1049",
+   "built_at": "2026-12-11T20:33:06.426Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-10T20:55:53.872Z"
+    "scanned_at": "2026-12-11T22:00:07.925Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-10T20:55:55.587Z"
+    "scanned_at": "2026-12-11T22:00:09.209Z"
    }
   },
   "scorecard": {
    "score": 6.9,
-   "date": "2026-12-10T18:34:17Z",
-   "commit": "7c95bdf08fa68f0efc5b443589a67d8fb54be1a4"
+   "date": "2026-12-11T20:32:27Z",
+   "commit": "9e400b3a10494c0cb73938e669b30fd68da12a70"
   }
  },
  "proof": {
-  "commit": "7c95bdf08fa68f0efc5b443589a67d8fb54be1a4",
+  "commit": "9e400b3a10494c0cb73938e669b30fd68da12a70",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -63,9 +63,9 @@
    "date": "2026-12-04"
   },
   "redteam": {
-   "attacks": 128,
-   "held": 128,
-   "checked": "2026-11-19"
+   "attacks": 127,
+   "held": 127,
+   "checked": "2026-12-10"
   },
   "cent": {
    "fig": "66",
@@ -98,11 +98,11 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-10T20:01:38Z",
+  "pushed_at": "2026-12-11T20:53:01Z",
   "year": 2026,
-  "commits_all": 5014,
-  "commits_year": 5014,
-  "prs_merged": 526,
+  "commits_all": 5155,
+  "commits_year": 5155,
+  "prs_merged": 535,
   "releases": 17,
   "latest_release": {
    "tag": "v1.8.1",
@@ -112,39 +112,40 @@
    558,
    158,
    299,
-   1819,
-   1319,
+   1836,
+   1443,
    591,
    270
   ],
   "hours": [
-   11,
-   2,
+   12,
+   4,
    8,
    5,
    59,
-   116,
-   165,
-   207,
-   196,
-   352,
-   392,
-   466,
-   481,
-   408,
-   414,
-   356,
-   349,
-   281,
-   249,
-   206,
-   138,
+   120,
+   167,
+   212,
+   202,
+   355,
+   398,
+   472,
+   494,
+   425,
+   429,
+   372,
+   353,
+   291,
+   267,
+   214,
+   143,
    76,
    60,
    17
   ],
   "days": {
-   "2026-12-10": 184,
+   "2026-12-11": 124,
+   "2026-12-10": 201,
    "2026-12-07": 2,
    "2026-12-06": 4,
    "2026-12-05": 96,
@@ -183,8 +184,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 38,
-  "streak_current": 1,
+  "active_days": 39,
+  "streak_current": 2,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
