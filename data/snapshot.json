@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-12T20:47:04.860Z",
+  "checked_at": "2026-12-13T19:58:27.719Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "e0b9cb1888b0",
-   "built_at": "2026-12-12T05:40:01.610Z"
+   "sha": "bc9e588d0ec9",
+   "built_at": "2026-12-13T17:39:34.376Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "e0b9cb1888b0",
-   "built_at": "2026-12-12T05:40:01.610Z"
+   "sha": "bc9e588d0ec9",
+   "built_at": "2026-12-13T17:30:32.967Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-12T20:47:05.173Z"
+    "scanned_at": "2026-12-13T19:58:28.164Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-12T20:47:06.187Z"
+    "scanned_at": "2026-12-13T19:58:29.495Z"
    }
   },
   "scorecard": {
    "score": 6.4,
-   "date": "2026-12-12T20:22:04Z",
-   "commit": "cef410c8b548ccf628a0c6f72fa1d69525fa12e9"
+   "date": "2026-12-13T19:47:25Z",
+   "commit": "cc4da1e6a6100dc7a73a70cd7efc447836306baf"
   }
  },
  "proof": {
-  "commit": "cef410c8b548ccf628a0c6f72fa1d69525fa12e9",
+  "commit": "cc4da1e6a6100dc7a73a70cd7efc447836306baf",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,15 +98,15 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-12T20:35:03Z",
+  "pushed_at": "2026-12-13T19:47:00Z",
   "year": 2026,
-  "commits_all": 5448,
-  "commits_year": 5448,
-  "prs_merged": 540,
-  "releases": 17,
+  "commits_all": 5644,
+  "commits_year": 5644,
+  "prs_merged": 549,
+  "releases": 18,
   "latest_release": {
-   "tag": "v1.8.1",
-   "date": "2026-12-05T09:35:52Z"
+   "tag": "v1.9.0",
+   "date": "2026-12-12T21:31:52Z"
   },
   "weekdays": [
    558,
@@ -114,37 +114,38 @@
    299,
    1836,
    1472,
-   855,
-   270
+   920,
+   401
   ],
   "hours": [
-   12,
-   4,
-   8,
+   16,
    5,
-   59,
+   8,
+   11,
+   61,
    122,
-   173,
-   220,
-   210,
-   363,
-   409,
-   478,
-   501,
-   459,
-   466,
-   429,
-   410,
-   304,
-   270,
-   220,
-   149,
-   76,
-   75,
-   26
+   174,
+   230,
+   240,
+   371,
+   422,
+   490,
+   506,
+   467,
+   474,
+   435,
+   416,
+   306,
+   277,
+   222,
+   155,
+   95,
+   96,
+   45
   ],
   "days": {
-   "2026-12-12": 264,
+   "2026-12-13": 131,
+   "2026-12-12": 329,
    "2026-12-11": 153,
    "2026-12-10": 201,
    "2026-12-07": 2,
@@ -185,8 +186,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 40,
-  "streak_current": 3,
+  "active_days": 41,
+  "streak_current": 4,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -195,7 +196,7 @@
   "languages": [
    {
     "name": "TypeScript",
-    "pct": 95.3
+    "pct": 95.4
    },
    {
     "name": "Rust",
@@ -222,11 +223,11 @@
     "pct": 0.1
    },
    {
-    "name": "CSS",
+    "name": "Python",
     "pct": 0.1
    },
    {
-    "name": "Python",
+    "name": "CSS",
     "pct": 0.1
    },
    {
