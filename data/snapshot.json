@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-19T10:49:01.346Z",
+  "checked_at": "2026-12-20T10:52:21.172Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "4f2e1eb47c8c",
-   "built_at": "2026-12-18T21:57:08.895Z"
+   "sha": "737ba55a64e7",
+   "built_at": "2026-12-20T10:48:11.834Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "4f2e1eb47c8c",
-   "built_at": "2026-12-18T21:55:41.227Z"
+   "sha": "737ba55a64e7",
+   "built_at": "2026-12-20T10:46:28.209Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-19T10:49:01.506Z"
+    "scanned_at": "2026-12-20T10:52:21.507Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-19T10:49:02.229Z"
+    "scanned_at": "2026-12-20T10:52:22.525Z"
    }
   },
   "scorecard": {
    "score": 6.4,
-   "date": "2026-12-19T09:02:49Z",
-   "commit": "82eac9ebcfe88437de48059a4fcfa36a122cce1d"
+   "date": "2026-12-20T10:24:35Z",
+   "commit": "737ba55a64e70efb189ca4f24948dbe85bce2866"
   }
  },
  "proof": {
-  "commit": "82eac9ebcfe88437de48059a4fcfa36a122cce1d",
+  "commit": "737ba55a64e70efb189ca4f24948dbe85bce2866",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,11 +98,11 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-19T09:51:42Z",
+  "pushed_at": "2026-12-20T10:24:10Z",
   "year": 2026,
-  "commits_all": 5832,
-  "commits_year": 5832,
-  "prs_merged": 597,
+  "commits_all": 5858,
+  "commits_year": 5858,
+  "prs_merged": 602,
   "releases": 19,
   "latest_release": {
    "tag": "v2.0.0",
@@ -114,37 +114,38 @@
    325,
    1883,
    1503,
-   924,
-   410
+   937,
+   423
   ],
   "hours": [
    16,
    5,
-   27,
+   28,
    11,
-   61,
-   124,
+   66,
+   127,
    197,
-   234,
+   235,
    245,
-   382,
-   435,
+   384,
+   436,
    498,
    516,
    479,
    489,
-   442,
-   430,
-   313,
+   445,
+   432,
+   315,
    292,
    233,
-   162,
-   100,
-   96,
+   164,
+   103,
+   97,
    45
   ],
   "days": {
-   "2026-12-19": 4,
+   "2026-12-20": 13,
+   "2026-12-19": 17,
    "2026-12-18": 31,
    "2026-12-17": 47,
    "2026-12-16": 26,
@@ -192,8 +193,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 47,
-  "streak_current": 10,
+  "active_days": 48,
+  "streak_current": 11,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -202,15 +203,15 @@
   "languages": [
    {
     "name": "TypeScript",
-    "pct": 95.5
+    "pct": 95.2
    },
    {
     "name": "Rust",
-    "pct": 1.1
+    "pct": 1.2
    },
    {
     "name": "JavaScript",
-    "pct": 1
+    "pct": 1.1
    },
    {
     "name": "HTML",
@@ -218,22 +219,22 @@
    },
    {
     "name": "Shell",
-    "pct": 0.7
+    "pct": 0.8
+   },
+   {
+    "name": "CSS",
+    "pct": 0.2
    },
    {
     "name": "TLA",
     "pct": 0.2
    },
    {
-    "name": "Dafny",
-    "pct": 0.1
-   },
-   {
     "name": "Python",
     "pct": 0.1
    },
    {
-    "name": "CSS",
+    "name": "Dafny",
     "pct": 0.1
    },
    {
@@ -241,15 +242,15 @@
     "pct": 0.1
    },
    {
+    "name": "Dockerfile",
+    "pct": 0
+   },
+   {
     "name": "Open Policy Agent",
     "pct": 0
    },
    {
     "name": "Swift",
-    "pct": 0
-   },
-   {
-    "name": "Dockerfile",
     "pct": 0
    },
    {
