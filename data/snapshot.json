@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-20T10:52:21.172Z",
+  "checked_at": "2026-12-21T13:02:00.834Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "recorded_demo",
    "words": "Recorded demo · the live runner runs during live runs",
    "runner": "off",
-   "sha": "737ba55a64e7",
-   "built_at": "2026-12-20T10:48:11.834Z"
+   "sha": "d2ea545333b3",
+   "built_at": "2026-12-21T11:26:16.877Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "737ba55a64e7",
-   "built_at": "2026-12-20T10:46:28.209Z"
+   "sha": "d2ea545333b3",
+   "built_at": "2026-12-21T11:24:24.251Z"
   }
  },
  "security": {
@@ -23,10 +23,10 @@
    "site": {
     "host": "kit11.max-31b.workers.dev",
     "grade": "A+",
-    "score": 135,
-    "passed": 12,
+    "score": 130,
+    "passed": 11,
     "total": 12,
-    "scanned_at": "2026-12-20T10:52:21.507Z"
+    "scanned_at": "2026-12-21T13:02:01.144Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-20T10:52:22.525Z"
+    "scanned_at": "2026-12-21T13:02:02.783Z"
    }
   },
   "scorecard": {
    "score": 6.4,
-   "date": "2026-12-20T10:24:35Z",
-   "commit": "737ba55a64e70efb189ca4f24948dbe85bce2866"
+   "date": "2026-12-21T11:12:16Z",
+   "commit": "d2ea545333b3e7dc063065f4b64507565c755b0f"
   }
  },
  "proof": {
-  "commit": "737ba55a64e70efb189ca4f24948dbe85bce2866",
+  "commit": "d2ea545333b3e7dc063065f4b64507565c755b0f",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,24 +98,24 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-20T10:24:10Z",
+  "pushed_at": "2026-12-21T11:11:50Z",
   "year": 2026,
-  "commits_all": 5858,
-  "commits_year": 5858,
-  "prs_merged": 602,
+  "commits_all": 5870,
+  "commits_year": 5870,
+  "prs_merged": 604,
   "releases": 19,
   "latest_release": {
    "tag": "v2.0.0",
    "date": "2026-12-14T06:34:10Z"
   },
   "weekdays": [
-   583,
+   589,
    204,
    325,
    1883,
    1503,
    937,
-   423
+   429
   ],
   "hours": [
    16,
@@ -127,24 +127,25 @@
    197,
    235,
    245,
-   384,
-   436,
-   498,
-   516,
-   479,
+   385,
+   440,
+   499,
+   518,
+   482,
    489,
    445,
    432,
    315,
    292,
-   233,
+   234,
    164,
    103,
    97,
    45
   ],
   "days": {
-   "2026-12-20": 13,
+   "2026-12-21": 6,
+   "2026-12-20": 19,
    "2026-12-19": 17,
    "2026-12-18": 31,
    "2026-12-17": 47,
@@ -193,8 +194,8 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 48,
-  "streak_current": 11,
+  "active_days": 49,
+  "streak_current": 12,
   "streak_best": 13,
   "busiest": {
    "date": "2026-11-12",
@@ -203,14 +204,14 @@
   "languages": [
    {
     "name": "TypeScript",
-    "pct": 95.2
-   },
-   {
-    "name": "Rust",
-    "pct": 1.2
+    "pct": 94.6
    },
    {
     "name": "JavaScript",
+    "pct": 1.7
+   },
+   {
+    "name": "Rust",
     "pct": 1.1
    },
    {
