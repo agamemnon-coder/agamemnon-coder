@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-23T12:21:59.884Z",
+  "checked_at": "2026-12-24T12:31:27.738Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "ok",
    "words": "Demo runner retired 14 Nov 2026 · the hosted pages replay its recorded runs",
    "runner": "retired",
-   "sha": "e4b3c3c79e26",
-   "built_at": "2026-12-23T06:52:17.864Z"
+   "sha": "6110a33ec342",
+   "built_at": "2026-12-24T07:09:00.915Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "e4b3c3c79e26",
-   "built_at": "2026-12-23T06:50:11.542Z"
+   "sha": "6110a33ec342",
+   "built_at": "2026-12-24T06:55:36.317Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 140,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-23T12:22:00.055Z"
+    "scanned_at": "2026-12-24T12:31:28.047Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 135,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-23T12:22:01.820Z"
+    "scanned_at": "2026-12-24T12:31:30.053Z"
    }
   },
   "scorecard": {
    "score": 6.4,
-   "date": "2026-12-23T05:36:51Z",
-   "commit": "e4b3c3c79e26915fb0b52b0a251d51bc6c104953"
+   "date": "2026-12-24T06:17:11Z",
+   "commit": "6110a33ec342b07ffb08149b83ee5622a14639b9"
   }
  },
  "proof": {
-  "commit": "e4b3c3c79e26915fb0b52b0a251d51bc6c104953",
+  "commit": "6110a33ec342b07ffb08149b83ee5622a14639b9",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,11 +98,11 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-23T07:01:01Z",
+  "pushed_at": "2026-12-24T12:28:54Z",
   "year": 2026,
-  "commits_all": 6672,
-  "commits_year": 6672,
-  "prs_merged": 607,
+  "commits_all": 6693,
+  "commits_year": 6693,
+  "prs_merged": 611,
   "releases": 19,
   "latest_release": {
    "tag": "v2.0.0",
@@ -111,8 +111,8 @@
   "weekdays": [
    865,
    729,
-   326,
-   1883,
+   346,
+   1884,
    1503,
    937,
    429
@@ -124,27 +124,28 @@
    19,
    80,
    137,
-   206,
-   254,
+   207,
+   255,
    268,
    399,
    461,
    524,
    571,
    552,
-   552,
-   506,
-   484,
-   359,
-   338,
+   555,
+   508,
+   487,
+   364,
+   341,
    242,
    228,
    159,
-   144,
+   147,
    79
   ],
   "days": {
-   "2026-12-23": 1,
+   "2026-12-24": 1,
+   "2026-12-23": 21,
    "2026-12-22": 525,
    "2026-12-21": 282,
    "2026-12-20": 19,
@@ -196,9 +197,9 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 51,
-  "streak_current": 14,
-  "streak_best": 14,
+  "active_days": 52,
+  "streak_current": 15,
+  "streak_best": 15,
   "busiest": {
    "date": "2026-11-12",
    "n": 857
