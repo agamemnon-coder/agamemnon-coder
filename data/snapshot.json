@@ -1,21 +1,21 @@
 {
  "live": {
-  "checked_at": "2026-12-27T11:50:28.323Z",
+  "checked_at": "2026-12-28T14:23:04.944Z",
   "site": {
    "host": "kit11.max-31b.workers.dev",
    "status": "ok",
    "words": "Demo runner retired 14 Nov 2026 · the hosted pages replay its recorded runs",
    "runner": "retired",
-   "sha": "90b410073c4b",
-   "built_at": "2026-12-27T11:29:25.791Z"
+   "sha": "04fc3f1c500d",
+   "built_at": "2026-12-28T11:02:11.685Z"
   },
   "engine": {
    "host": "purser-try.max-31b.workers.dev",
    "ok": true,
    "d1": "ok",
    "r2": "ok",
-   "sha": "90b410073c4b",
-   "built_at": "2026-12-27T11:24:35.986Z"
+   "sha": "04fc3f1c500d",
+   "built_at": "2026-12-28T10:56:59.394Z"
   }
  },
  "security": {
@@ -26,7 +26,7 @@
     "score": 150,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-27T11:50:28.541Z"
+    "scanned_at": "2026-12-28T14:23:05.301Z"
    },
    "engine": {
     "host": "purser-try.max-31b.workers.dev",
@@ -34,17 +34,17 @@
     "score": 145,
     "passed": 12,
     "total": 12,
-    "scanned_at": "2026-12-27T11:50:30.854Z"
+    "scanned_at": "2026-12-28T14:23:07.309Z"
    }
   },
   "scorecard": {
    "score": 6.4,
-   "date": "2026-12-27T09:56:33Z",
-   "commit": "90b410073c4b54a6f309c001480f47a25f869b04"
+   "date": "2026-12-28T10:31:01Z",
+   "commit": "04fc3f1c500da1d73d794dc6b24361d65b419761"
   }
  },
  "proof": {
-  "commit": "90b410073c4b54a6f309c001480f47a25f869b04",
+  "commit": "04fc3f1c500da1d73d794dc6b24361d65b419761",
   "zeroTrust": {
    "run": 55,
    "stopped": 55,
@@ -98,53 +98,54 @@
  "activity": {
   "repo": "agamemnon-coder/x402-business-agents",
   "created_at": "2026-10-29T04:37:10Z",
-  "pushed_at": "2026-12-27T11:29:15Z",
+  "pushed_at": "2026-12-28T13:53:45Z",
   "year": 2026,
-  "commits_all": 7574,
-  "commits_year": 7574,
-  "prs_merged": 620,
-  "releases": 19,
+  "commits_all": 7607,
+  "commits_year": 7607,
+  "prs_merged": 628,
+  "releases": 20,
   "latest_release": {
-   "tag": "v2.0.0",
-   "date": "2026-12-14T06:34:10Z"
+   "tag": "v2.1.1",
+   "date": "2026-12-27T22:08:33Z"
   },
   "weekdays": [
-   865,
+   873,
    732,
    346,
    2581,
    1663,
    952,
-   435
+   460
   ],
   "hours": [
-   43,
+   44,
    39,
    45,
    20,
    83,
    139,
-   213,
-   291,
-   295,
-   436,
-   514,
-   584,
-   643,
-   597,
-   590,
-   568,
+   214,
+   294,
+   296,
+   437,
+   516,
    587,
-   454,
-   387,
-   292,
-   306,
-   196,
-   173,
-   79
+   644,
+   598,
+   591,
+   570,
+   589,
+   457,
+   388,
+   294,
+   309,
+   198,
+   174,
+   81
   ],
   "days": {
-   "2026-12-27": 6,
+   "2026-12-28": 8,
+   "2026-12-27": 31,
    "2026-12-26": 15,
    "2026-12-25": 160,
    "2026-12-24": 698,
@@ -200,9 +201,9 @@
    "2026-10-30": 110,
    "2026-10-29": 126
   },
-  "active_days": 55,
-  "streak_current": 18,
-  "streak_best": 18,
+  "active_days": 56,
+  "streak_current": 19,
+  "streak_best": 19,
   "busiest": {
    "date": "2026-11-12",
    "n": 857
@@ -222,7 +223,7 @@
    },
    {
     "name": "HTML",
-    "pct": 0.7
+    "pct": 0.6
    },
    {
     "name": "Shell",
@@ -238,7 +239,7 @@
    },
    {
     "name": "Python",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "name": "Dafny",
