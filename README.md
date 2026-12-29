@@ -1,26 +1,24 @@
-<!-- Written by scripts/build.mjs from data/snapshot.json; edit the generator, not this file. -->
 <div align="center">
 
-<a href="https://kit11.max-31b.workers.dev/home"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-narrow-light.svg"><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero.svg" alt="purser — command centre. site: kit11.max-31b.workers.dev, up build 04fc3f1c500d; engine: purser-try.max-31b.workers.dev, ok build 04fc3f1c500d; headers: Mozilla Observatory, A+ · A+ 12/12 tests each; supply: OpenSSF Scorecard, 6.4 / 10; attacks: payment path stopped, 55 of 55 0 moved money; mutants: planted bugs caught, 4,502 of 4,502; tests: passing, last full run, 15,726 4 Dec; money: test only, sandbox nothing real moves. Replay of the recorded /try walk of 21 Nov 2026 (test money): invoice BTX-2026-21 from Bergtex Textil GmbH, EUR 1,850.00, above the agent's EUR 500.00 limit; the CFO signs the SHA-256 of the exact terms (0c4ce29d…b4b1) with a virtual test passkey; paid, Airwallex sandbox PAID (settlement simulated). The same signature with EUR 1,850.01: refused, nothing paid." width="100%"></picture></a>
+<a href="https://purseragent.com"><picture>
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/purser-still-dark.webp">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/purser-still-light.webp">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/purser-phone-dark.webp">
+<source media="(max-width: 600px)" srcset="assets/purser-phone-light.webp">
+<source media="(prefers-color-scheme: dark)" srcset="assets/purser-dark.webp">
+<img src="assets/purser-light.webp" width="100%" alt="Purser: AI pays your invoices, your Face ID signs the big ones. An invoice of 1,850.00 euros is above the limit of 500, so it is signed with Face ID. One cent is changed after that, and the payment is refused.">
+</picture></a>
 
-**Purser** lets AI agents pay supplier invoices through Airwallex.<br>Above a limit, the CFO signs the exact terms with Face ID. Test money only.
+### I build Purser.
 
-**Finalist · Airwallex Agentic Banking Hackathon**
+AI agents read and pay supplier invoices. Above your limit, you sign the exact amount.<br>
+Change one cent after that, and the payment is refused.
 
-Featured by Airwallex in [*What We Learned at the Airwallex Agentic Banking Hackathon: Closing the Trust Gap in AI Payments*](https://www.linkedin.com/pulse/what-we-learned-airwallex-agentic-banking-hackathon-closing-dan-kim-liuhc) · Dan Kim, VP Product Partnerships · 30 Nov 2026
+**[Three awards at the Airwallex Agentic Banking Hackathon](https://www.airwallex.com/global/blog/meet-the-airwallex-agentic-banking-hackathon-winners)**<br>
+Founder's Award, Visa Award and Alta Award
 
-[Try it](https://kit11.max-31b.workers.dev/try) &nbsp;·&nbsp; [Proof](https://kit11.max-31b.workers.dev/proof) &nbsp;·&nbsp; [Repo](https://github.com/agamemnon-coder/x402-business-agents) &nbsp;·&nbsp; [Security](https://github.com/agamemnon-coder/x402-business-agents/security/policy)
+[Website](https://purseragent.com) &nbsp;·&nbsp; [Try it](https://purseragent.com/try) &nbsp;·&nbsp; [Code](https://github.com/agamemnon-coder/x402-business-agents) &nbsp;·&nbsp; [Security](https://purseragent.com/security)
 
-<a href="https://kit11.max-31b.workers.dev/home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/live-light.svg"><img src="assets/live.svg" alt="Live systems. site: kit11.max-31b.workers.dev up build 04fc3f1c500d; engine: purser-try.max-31b.workers.dev ok build 04fc3f1c500d; headers: Mozilla Observatory A+ · A+ 12/12 tests each; supply: OpenSSF Scorecard 6.4 / 10." width="400"></picture></a>
-<a href="https://kit11.max-31b.workers.dev/proof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/proof-light.svg"><img src="assets/proof.svg" alt="Proof, from the records of x402-business-agents: 55 of 55 attacks on the payment path stopped (0 moved money · harness, rails simulated); 4,502 of 4,502 planted bugs caught (mutation testing, 16 module groups); 127 of 127 attacks on the /try API held (red team, local servers, 27 Dec); 15,726 tests passing (last full run, 4 Dec); 66 one-cent changes refused after approval (public /try walks); 132 Airwallex transfers PAID from /try (PAID by the sandbox's simulation). Test money only." width="400"></picture></a>
-
-<a href="https://kit11.max-31b.workers.dev/try"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agamemnon-coder/x402-business-agents/main/docs/assets/payment-life-tall-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/agamemnon-coder/x402-business-agents/main/docs/assets/payment-life-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agamemnon-coder/x402-business-agents/main/docs/assets/anim/payment-life-dark.svg"><img src="https://raw.githubusercontent.com/agamemnon-coder/x402-business-agents/main/docs/assets/anim/payment-life-light.svg" alt="One payment, from the recorded /try walk of 21 Nov 2026: invoice BTX-2026-21, EUR 1,850.00, proposed, checked, signed over the SHA-256 of the exact terms (in this walk, a virtual test passkey), then PAID in the Airwallex sandbox (settlement simulated); the same signature with EUR 1,850.01 is refused and nothing is paid. Test money only." width="100%"></picture></a>
-
-<a href="https://github.com/agamemnon-coder/x402-business-agents/commits/main"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"><img src="assets/activity.svg" alt="Repo activity, agamemnon-coder/x402-business-agents: 7,607 commits on main, 7,607 in 2026, 628 pull requests merged, 20 releases. Commits by weekday, Monday to Sunday (UTC): 873, 732, 346, 2,581, 1,663, 952, 460." width="400"></picture></a>
-<a href="https://github.com/agamemnon-coder/x402-business-agents/graphs/commit-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/calendar-light.svg"><img src="assets/calendar.svg" alt="Commit calendar, last 15 weeks: current streak 19 days, best streak 19 days, busiest day 12 Nov 2026 with 857 commits." width="400"></picture></a>
-<a href="https://kit11.max-31b.workers.dev/home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lighthouse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/lighthouse-light.svg"><img src="assets/lighthouse.svg" alt="Lighthouse 13.6.0, mobile, measured 30 Nov 2026: kit11.max-31b.workers.dev: performance 70, accessibility 100, best practices 100, SEO 92; purser-try.max-31b.workers.dev: performance 83, accessibility 100, best practices 100, SEO 100." width="400"></picture></a>
-<a href="https://github.com/agamemnon-coder/x402-business-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/rhythm-light.svg"><img src="assets/rhythm.svg" alt="Commits by hour of day (UTC) and languages by bytes: TypeScript 95.7%, JavaScript 1.3%, Rust 0.9%, HTML 0.6%, Shell 0.6%, CSS 0.2%." width="400"></picture></a>
-
-<sub>Every figure is read from a public source by <a href="scripts/build.mjs">scripts/build.mjs</a>, refreshed daily: the hosts' health endpoints, Mozilla Observatory, OpenSSF Scorecard, the record files in <a href="https://github.com/agamemnon-coder/x402-business-agents">x402-business-agents</a> and the GitHub REST API. Simulated parts are labelled. Test money only.</sub>
+<sub>Now in pilot. Test money only.</sub>
 
 </div>
